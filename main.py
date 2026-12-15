@@ -1,5 +1,7 @@
 import os
 from math import gcd, isqrt
+# Divisor sum for up to 128 big integers: trial division, deterministic
+# Miller-Rabin, Pollard-Brent rho, with factor and result caches.
 _lim = 1000
 _sieve = bytearray(b"\x01") * (_lim + 1)
 _sieve[0:2] = b"\x00\x00"
